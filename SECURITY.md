@@ -17,7 +17,7 @@ We believe in rewarding researchers who help us keep Rady AI secure.
 ### Rewards
 For each **valid, previously unreported security vulnerability** that you find and report, you will receive:
 
-🎁 **3 months of Rady Premium for free**
+🎁 **1 month of Rady Pro for free**
 
 ### Eligibility
 - The issue must be a genuine security vulnerability (not a feature request, configuration issue, or already known bug)
@@ -53,9 +53,9 @@ We're committed to working with the security community to verify, reproduce, and
 
 ### Live Uptime & Incident Updates
 Check real-time uptime, performance, and incident updates for Rady AI. Stay informed on the status of Rady AI Chat and API services.
-https://radyai.com/infopages/status.html
+https://status.radyai.com
 
 ---
 <p align="center">
-  <sub>© 2026 RADCO. All rights reserved.</sub>
+  <sub>© 2027 RADCO. All rights reserved.</sub>
 </p>
