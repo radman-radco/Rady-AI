@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://forthcoming-beige-dugpor0x.edgeone.dev/file.png" alt="Rady by RADCO" width="380" onclick="window.location = 'https://radyai.com/home'">
+<img src="./media/full_no_backgound.svg" alt="Rady by RADCO" width="380" onclick="window.location = 'https://radyai.com/home'">
 
 <br><br>
 
