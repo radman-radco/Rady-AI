@@ -79,14 +79,14 @@ All plans include 25% off with yearly billing. [Full pricing →](https://radyai
 
 ## What people are saying
 
-> *"Finally an AI that doesn't make me feel like I'm filing a support ticket. Rady actually helps me think through problems instead of just giving me answers."*
-> — **Sarah K.**, Full-Stack Developer
+> *"For me personaly it seems alot more capable than Claude but it can be abit slower when you use Stanline!"*
+> — **Ben .W**, C Developer
 
-> *"The way it remembers context across conversations is honestly impressive. Saves me from repeating myself constantly, which is huge when you're juggling multiple projects."*
-> — **Marcus P.**, Product Manager
+> *"This is what exactly a researcher need. I have been using this since March 2026 every single day as an agent always next to me..."*
+> — **Zahra B.**, Researcher at Meta
 
-> *"My whole team switched after seeing how much faster I was getting through research. The collaboration features are solid."*
-> — **Aisha L.**, Engineering Team Lead
+> *"My whole team switched after seeing how much smarter it was, I love how it shows you what its exactly doing at any time"*
+> — **Sebastian F.**, Engineering Team Lead
 
 ---
 
