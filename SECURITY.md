@@ -29,7 +29,7 @@ For each **valid, previously unreported security vulnerability** that you find a
 ### Scope
 The program covers:
 - The main Rady AI platform at https://radyai.com
-- All subdomains listed in our tools
+- No other subdomains listed in our tools
 - API endpoints
 - Authentication mechanisms
 
