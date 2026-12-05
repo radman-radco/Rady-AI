@@ -79,13 +79,13 @@ All plans include 25% off with yearly billing. [Full pricing →](https://radyai
 
 ## What people are saying
 
-> *"For me personaly it seems alot more capable than Claude but it can be abit slower when you use Stanline!"*
+> *"For me personaly it seems alot more capable than Claude but it can be abit slower when you use Stanline!"* <br>
 > — **Ben .W**, C Developer
 
-> *"This is what exactly a researcher need. I have been using this since March 2026 every single day as an agent always next to me..."*
+> *"This is what exactly a researcher need. I have been using this since March 2026 every single day as an agent always next to me..."* <br>
 > — **Zahra B.**, Researcher at Meta
 
-> *"My whole team switched after seeing how much smarter it was, I love how it shows you what its exactly doing at any time"*
+> *"My whole team switched after seeing how much smarter it was, I love how it shows you what its exactly doing at any time"* <br>
 > — **Sebastian F.**, Engineering Team Lead
 
 ---
