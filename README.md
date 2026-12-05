@@ -80,7 +80,7 @@ All plans include 25% off with yearly billing. [Full pricing →](https://radyai
 ## What people are saying
 
 > *"For me personaly it seems alot more capable than Claude but it can be abit slower when you use Stanline!"* <br>
-> — **Ben .W**, C Developer
+> — **Ben .W**, C# Developer
 
 > *"This is what exactly a researcher need. I have been using this since March 2026 every single day as an agent always next to me..."* <br>
 > — **Zahra B.**, Researcher at Meta
