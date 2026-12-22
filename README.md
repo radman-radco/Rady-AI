@@ -8,6 +8,8 @@
 
 ### The AI that compacts your workflow.
 
+## Stanline 7.2 IS HERE!!
+
 <p>
   <img src="https://img.shields.io/badge/version-7.1-0a4d4d?style=flat-square&labelColor=084040" alt="Version">
   <img src="https://img.shields.io/badge/company-RADCO-1a1a1a?style=flat-square&labelColor=111" alt="RADCO">
