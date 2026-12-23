@@ -8,7 +8,7 @@
 
 ### The AI that compacts your workflow.
 
-## Stanline 7.2 IS HERE!!
+## Stanline 7.2 IS HERE!! <a href="https://radyai.com/blogs"> Read blog</a>
 
 <p>
   <img src="https://img.shields.io/badge/version-7.2-0a4d4d?style=flat-square&labelColor=084040" alt="Version">
